@@ -9,7 +9,7 @@ const Home = () => {
     >
       <div className="flex flex-col items-center justify-center gap-8 p-5 text-center">
         <img
-          src="/image.jpg"
+          src={`${import.meta.env.BASE_URL}image.jpg`}
           alt=""
           className="w-[250px] h-[250px] sm:w-[300px] sm:h-[300px] rounded-full"
         />
