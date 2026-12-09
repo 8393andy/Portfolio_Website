@@ -9,7 +9,7 @@ const Projects = () => {
       <h1 className="text-center text-5xl font-light">Projects</h1>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-5">
-        <div className="text-left space-y-3 border-2 hover:scale-105 transition-all duration-200 cursor-pointer px-8 py-10 border-[#64748B] rounded-lg hover:bg-teal-50">
+        <div className="text-left space-y-3 border-2 hover:scale-105 transition-all duration-200 cursor-pointer px-8 py-10 border-[#64748B] rounded-lg hover:bg-[#CBD5E1]">
           <h1 className="text-3xl font-semibold">
             Inventory Management Web Application
           </h1>
@@ -40,7 +40,7 @@ const Projects = () => {
           </ul>
         </div>
 
-        <div className="text-left space-y-3 border-2 hover:scale-105 transition-all duration-200 cursor-pointer px-8 py-10 border-[#64748B] rounded-lg hover:bg-teal-50">
+        <div className="text-left space-y-3 border-2 hover:scale-105 transition-all duration-200 cursor-pointer px-8 py-10 border-[#64748B] rounded-lg hover:bg-[#CBD5E1]">
           <h1 className="text-3xl font-semibold">
             FIFA Player Performance Analysis & Match Outcome Prediction
           </h1>
@@ -74,7 +74,7 @@ const Projects = () => {
           </ul>
         </div>
 
-        <div className="text-left space-y-3 border-2 hover:scale-105 transition-all duration-200 cursor-pointer px-8 py-10 border-[#64748B] rounded-lg hover:bg-teal-50">
+          <div className="text-left space-y-3 border-2 hover:scale-105 transition-all duration-200 cursor-pointer px-8 py-10 border-[#64748B] rounded-lg hover:bg-[#CBD5E1]">
           <h1 className="text-3xl font-semibold">Project 3</h1>
           <h3 className="text-lg text-gray-700">Skills Used: </h3>
           <ul className="text-sm text-gray-600 list-disc list-outside pl-5 space-y-2">

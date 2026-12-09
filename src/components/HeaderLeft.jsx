@@ -10,7 +10,7 @@ const HeaderLeft = () => {
     <div className="md:flex-[1]">
       <div className="min-h-screen top-0 hidden md:sticky md:flex items-center justify-center bg-[#1E293B] text-white">
         <ul className="flex flex-col gap-10">
-          {["home", "experience", "project", "contact"].map((item) => (
+          {["home", "experience", "projects"].map((item) => (
             <li
               key={item}
               className="flex items-center justify-start cursor-pointer font-medium transition-all duration-200 group sm:text-lg md:text-xl xl:text-3xl"
@@ -36,10 +36,6 @@ const HeaderLeft = () => {
         <a href = "#projects" className = "flex flex-col items-center justify-center">
           <BiCode className = "text-2xl" />
           <span className = "text-xs">Projects</span>
-        </a>
-        <a href = "#contact" className = "flex flex-col items-center justify-center">
-          <BiMailSend className = "text-2xl" />
-          <span className = "text-xs">Contact</span>
         </a>
       </div>
     </div>
