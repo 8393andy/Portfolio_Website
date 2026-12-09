@@ -11,10 +11,22 @@ const Experience = () => {
         <div className="flex-1">
           <div className="relative space-y-1 border-l-2 p-8 text-left">
             <h3 className="text-xl font-semibold md:text-2xl">Experience 1</h3>
-            <p className="font-light text-lg text-gray-600">Where</p>
+            <p className="font-light text-lg text-gray-600">Urban Air Trampoline and Adventure Park | Frederick, MD | November 2026 - Present</p>
             <p className="text-md text-gray-600">
-              description description description description description
-              description description
+               <ul className="list-disc space-y-2 pl-5 text-md text-gray-600">
+              <li>
+                Developed automated email communication workflows using Activepieces and Microsoft Outlook to streamline customer outreach for approximately 50 weekly party bookings.
+              </li>
+              <li>
+                Created automated processes to filter and extract customer booking information from spreadsheets and populate predefined email templates with relevant details.
+              </li>
+              <li>
+                Integrated Activepieces with Outlook to automate personalized email delivery, reducing repetitive manual tasks and improving communication efficiency.
+              </li>
+               <li>
+               Designed and implemented workflow automation solutions to improve operational efficiency and streamline reservation related communications.
+              </li>
+            </ul>
             </p>
             <span className="absolute -left-[11px] top-10 h-5 w-5 rounded-full bg-[#1E293B]"></span>
           </div>
