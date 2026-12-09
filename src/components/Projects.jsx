@@ -75,12 +75,13 @@ const Projects = () => {
         </div>
 
           <div className="text-left space-y-3 border-2 hover:scale-105 transition-all duration-200 cursor-pointer px-8 py-10 border-[#64748B] rounded-lg hover:bg-[#CBD5E1]">
-          <h1 className="text-3xl font-semibold">Project 3</h1>
-          <h3 className="text-lg text-gray-700">Skills Used: </h3>
+          <h1 className="text-3xl font-semibold">BitTorrent Client</h1>
+          <h3 className="text-lg text-gray-700">Skills Used: Python, TCP/IP, HTTP, BitTorrent Protocol, Bencoding/Bdecoding, Performance Testing, Transmission/qBittorrent</h3>
           <ul className="text-sm text-gray-600 list-disc list-outside pl-5 space-y-2">
-            <li>Description point 1</li>
-            <li>Description point 2</li>
-            <li>Description point 3</li>
+            <li>Collaborated in a 4-member team to develop a BitTorrent client from scratch, implementing tracker communication and peer-to-peer file transfers.</li>
+            <li>Implemented HTTP tracker communication with support for compact peer response formats to discover peers in the BitTorrent network.</li>
+            <li>Developed peer-to-peer file downloading functionality to support downloads from both custom and official BitTorrent clients.</li>
+            <li>Conducted interoperability and performance testing against established BitTorrent clients (Transmission/qBittorrent), evaluating download speed and stability against a reference implementation.</li>
           </ul>
         </div>
       </div>
