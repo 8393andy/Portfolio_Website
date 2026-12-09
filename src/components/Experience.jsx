@@ -22,10 +22,10 @@ const Experience = () => {
         <div className="flex-1">
           <div className="relative space-y-1 border-l-2 p-8 text-left">
             <h3 className="text-xl font-semibold md:text-2xl">
-              Kumon – Teaching Assistant
+              Teaching Assistant
             </h3>
             <p className="font-light text-lg text-gray-600">
-              Frederick, MD | July 2020 – October 2020
+              Kumon | Frederick, MD | July 2020 – October 2020
             </p>
             <ul className="list-disc space-y-2 pl-5 text-md text-gray-600">
               <li>
