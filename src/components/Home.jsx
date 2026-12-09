@@ -19,9 +19,14 @@ const Home = () => {
             Andy Sun
           </h1>
           <p className="max-w-[500px] text-md text-gray-500">
-            description description description description description
-            description description description description description
-            description description description description
+            I'm a Computer Science graduate from the University of Maryland, College Park, 
+            with a minor in Statistics. I have experience developing full-stack web 
+            applications, building backend services, and deploying applications using 
+            AWS cloud services. Through academic and personal projects, I've gained experience 
+            with software development, database management, version control, and 
+            collaborative engineering workflows. I'm passionate about building reliable, 
+            scalable applications and exploring cloud technologies and modern software 
+            engineering practices.
           </p>
         </div>
       </div>
